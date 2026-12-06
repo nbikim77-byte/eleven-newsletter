@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>일레븐뉴스레터 주간 탁구 뉴스 Vol.29</title>
+<!-- 카카오톡 미리보기용 OG 태그 -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="일레븐뉴스레터 Vol.29 | 혼성 팀 월드컵 동메달 · 위크 포인트 공략">
+<meta property="og:description" content="파주 일레븐탁구교실 주간 탁구 뉴스 — 2026.12.07(월) 발행. 혼성 팀 월드컵 동메달·중국 4연패, WTT 파이널스 홍콩 프리뷰, 알쓸신탁 「탁구화가 정말 다른가」">
+<meta property="og:url" content="https://nbikim77-byte.github.io/eleven-newsletter/eleven-newsletter-vol29.html">
+<meta property="og:image" content="https://nbikim77-byte.github.io/eleven-newsletter/og-vol29.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700;900&family=Noto+Sans+KR:wght@300;400;500;700&family=Black+Han+Sans&display=swap" rel="stylesheet">
+<style>
+:root {
+--navy:#0f3d2e; --navy2:#1f6b4a; --red:#f26b1d; --gold:#b8e04a;
+--sky:#eef6ea; --line:#d3e4cf; --text:#1b2e24; --muted:#687a6f; --white:#ffffff;
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:'Noto Sans KR',sans-serif; background:#cfe3c8; color:var(--text); padding:28px 10px 48px; line-height:1.6; }
+.page { max-width:800px; margin:0 auto; }
+.header { background:var(--navy); border-radius:18px 18px 0 0; overflow:hidden; }
+.ribbon { background:var(--red); display:flex; justify-content:space-between; padding:7px 28px; font-size:11px; color:rgba(255,255,255,.9); letter-spacing:.1em; font-weight:500; }
+.hero { padding:38px 40px 30px; position:relative; overflow:hidden; }
+.hero::after { content:'🏓'; position:absolute; right:-18px; top:-10px; font-size:200px; opacity:.05; transform:rotate(-20deg); }
+.pub-label { font-size:11px; color:rgba(255,255,255,.45); letter-spacing:.18em; text-transform:uppercase; margin-bottom:10px; }
+.logo { font-family:'Black Han Sans',sans-serif; font-size:64px; color:#fff; line-height:1; }
+.logo em { color:var(--gold); font-style:normal; }
+.tagline { font-family:'Noto Serif KR',serif; color:rgba(255,255,255,.6); font-size:13.5px; margin-top:10px; letter-spacing:.06em; }
+.hero-foot { margin-top:22px; display:flex; gap:14px; align-items:center; flex-wrap:wrap; }
+.badge { padding:5px 16px; border-radius:20px; font-size:12px; font-weight:700; }
+.badge-vol { background:var(--gold); color:var(--navy); }
+.badge-date { background:rgba(255,255,255,.12); color:rgba(255,255,255,.75); }
+.badge-week { background:rgba(255,255,255,.08); color:rgba(255,255,255,.55); font-size:11px; }
+.nav-tabs { display:grid; grid-template-columns:repeat(4,1fr); background:var(--gold); }
+.tab { text-align:center; padding:12px 4px; font-size:11.5px; font-weight:700; color:var(--navy); border-right:1px solid rgba(15,61,46,.18); }
+.tab:last-child { border-right:none; }
+.tab-n { display:block; font-family:'Black Han Sans',sans-serif; font-size:22px; line-height:1; margin-bottom:2px; }
+.body { background:#fff; }
+.section { padding:36px 38px 32px; border-bottom:2px solid var(--line); }
+.section:last-child { border-bottom:none; }
+.sec-head { display:flex; align-items:center; gap:14px; margin-bottom:26px; padding-bottom:14px; border-bottom:2.5px solid var(--navy); }
+.sec-num { width:38px; height:38px; border-radius:9px; background:var(--navy); display:flex; align-items:center; justify-content:center; font-family:'Black Han Sans',sans-serif; font-size:20px; color:#fff; flex-shrink:0; }
+.sec-title { font-family:'Noto Serif KR',serif; font-size:20px; font-weight:700; color:var(--navy); }
+.sec-icon { margin-left:auto; font-size:28px; }
+.sec-period { margin-left:auto; font-size:11px; color:var(--muted); font-weight:500; white-space:nowrap; }
+.card { background:var(--sky); border-radius:12px; padding:20px 22px; margin-bottom:16px; border-left:4px solid var(--navy2); position:relative; }
+.card:last-child { margin-bottom:0; }
+.card.hot { border-left-color:var(--red); background:#fff5ee; }
+.card.gold-card { border-left-color:var(--gold); background:#f8fdea; }
+.pick-badge { position:absolute; top:14px; right:16px; background:var(--red); color:#fff; font-size:10px; font-weight:700; padding:3px 9px; border-radius:10px; }
+.gold-pick { background:var(--gold); color:var(--navy); }
+.tag { display:inline-block; border-radius:4px; font-size:10.5px; font-weight:700; padding:2px 9px; margin-bottom:8px; }
+.tag-navy { background:var(--navy); color:#fff; }
+.tag-red{ background:var(--red);color:#fff; }
+.tag-gold { background:var(--gold); color:var(--navy); }
+.tag-gray { background:#9aae9f; color:#fff; }
+.card-date { font-size:11px; color:var(--muted); font-weight:500; margin-bottom:6px; }
+.card-title { font-family:'Noto Serif KR',serif; font-size:16.5px; font-weight:700; color:var(--navy); line-height:1.45; margin-bottom:9px; padding-right:60px; }
+.card-body { font-size:13.5px; color:#34483c; line-height:1.8; }
+.card-body strong { color:var(--navy); font-weight:700; }
+.card-div { height:1px; background:var(--line); margin:14px 0; }
+.chips { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:12px; }
+.chip { background:#fff; border:2px solid var(--navy2); border-radius:20px; padding:5px 14px; font-size:12.5px; font-weight:700; color:var(--navy2); }
+.chip.win { border-color:var(--red); color:var(--red); background:#fff5ee; }
+.hl { background:linear-gradient(135deg,#f4fbe0,#fbfef3); border:1.5px solid var(--gold); border-radius:10px; padding:13px 17px; margin-top:14px; font-size:13px; color:#3d4f12; line-height:1.75; }
+.hl strong { color:#4f6b00; }
+.tech-box { background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 100%); border-radius:14px; padding:26px 28px; color:#fff; margin-bottom:16px; }
+.tech-term { font-family:'Black Han Sans',sans-serif; font-size:36px; color:var(--gold); margin-bottom:3px; }
+.tech-eng { font-size:13px; color:rgba(255,255,255,.55); margin-bottom:16px; letter-spacing:.1em; }
+.tech-body { font-size:13.5px; color:rgba(255,255,255,.9); line-height:1.85; }
+.tech-tip { background:rgba(184,224,74,.14); border-left:3px solid var(--gold); border-radius:0 8px 8px 0; padding:12px 16px; margin-top:12px; font-size:13px; color:rgba(255,255,255,.88); line-height:1.75; }
+.tech-tip strong { color:var(--gold); }
+.series-badge { display:inline-flex; align-items:center; gap:6px; background:var(--navy); color:var(--gold); font-size:11px; font-weight:700; padding:4px 12px; border-radius:20px; margin-bottom:18px; }
+.week-label { background:var(--navy); color:var(--gold); font-family:'Black Han Sans',sans-serif; font-size:13px; padding:8px 16px; border-radius:8px; display:inline-block; margin-bottom:18px; }
+.sch-grid { display:grid; gap:12px; }
+.sch-item { display:grid; grid-template-columns:80px 1fr; gap:14px; align-items:start; background:var(--sky); border-radius:10px; padding:14px 16px; border-left:4px solid var(--line); }
+.sch-item.dom{ border-left-color:var(--navy2); }
+.sch-item.intl{ border-left-color:var(--red); }
+.sch-item.youth { border-left-color:var(--gold); }
+.sch-date { text-align:center; background:#fff; border-radius:8px; padding:8px 4px; box-shadow:0 1px 4px rgba(0,0,0,.08); }
+.sch-month { font-size:10px; color:var(--muted); font-weight:700; letter-spacing:.1em; }
+.sch-day { font-family:'Black Han Sans',sans-serif; font-size:24px; color:var(--navy); line-height:1.1; }
+.sch-dow { font-size:10px; color:var(--muted); margin-top:2px; }
+.sch-name { font-weight:700; font-size:14px; color:var(--navy); margin-bottom:4px; }
+.sch-info { font-size:12.5px; color:var(--muted); line-height:1.65; }
+.footer { background:var(--navy); border-radius:0 0 18px 18px; padding:22px 38px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; }
+.footer-logo { font-family:'Black Han Sans',sans-serif; font-size:24px; color:var(--gold); }
+.footer-sub { font-size:11px; color:rgba(255,255,255,.45); margin-top:3px; }
+.footer-info { text-align:right; font-size:11.5px; color:rgba(255,255,255,.5); line-height:1.9; }
+
+/* ── 기술용어: 흔한 실수 / 올바른 동작 (고정 프레임) ── */
+.mc-grid { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:16px; }
+.mc { background:#fff; border-radius:12px; padding:16px 18px; border:2px solid; }
+.mc.bad { border-color:#e0533d; }
+.mc.good { border-color:#2e9a5c; }
+.mc-title { font-weight:700; font-size:14px; margin-bottom:8px; }
+.mc.bad .mc-title { color:#c9402c; }
+.mc.good .mc-title { color:#23804b; }
+.mc ul { list-style:none; font-size:12.8px; color:#34483c; line-height:1.75; }
+.mc li::before { content:'· '; font-weight:700; }
+
+/* ── 표 ── */
+.tbl { width:100%; border-collapse:collapse; font-size:12.6px; margin-top:14px; }
+.tbl th { background:var(--navy); color:#fff; padding:9px 8px; font-weight:700; text-align:center; }
+.tbl td { border-bottom:1px solid var(--line); padding:9px 8px; vertical-align:top; color:#34483c; line-height:1.6; }
+.tbl tr:nth-child(even) td { background:#f6faf3; }
+.tbl td.c { text-align:center; font-weight:700; color:var(--navy); white-space:nowrap; }
+.tbl td.k { font-weight:700; color:var(--navy2); white-space:nowrap; }
+
+/* ── 알쓸신탁 ── */
+.bonus { margin-top:30px; border:2px dashed var(--navy2); border-radius:14px; padding:24px 24px 22px; background:#fbfdf8; }
+.bonus-label { display:inline-block; background:var(--red); color:#fff; font-size:11px; font-weight:700; padding:3px 12px; border-radius:12px; margin-bottom:10px; }
+.bonus-title { font-family:'Noto Serif KR',serif; font-size:21px; font-weight:900; color:var(--navy); line-height:1.4; }
+.bonus-sub { font-size:12.5px; color:var(--muted); margin:4px 0 14px; }
+.bonus-intro { font-size:13.5px; color:#34483c; line-height:1.85; background:#fff; border-radius:10px; padding:14px 16px; border-left:4px solid var(--gold); }
+.st { margin-top:22px; }
+.st-head { display:flex; align-items:center; gap:10px; margin-bottom:8px; }
+.st-no { width:30px; height:30px; border-radius:50%; background:var(--navy); color:var(--gold); font-family:'Black Han Sans',sans-serif; font-size:16px; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+.st-title { font-family:'Noto Serif KR',serif; font-size:16px; font-weight:700; color:var(--navy); }
+.st-lead { font-size:13.2px; color:#34483c; line-height:1.8; margin-bottom:8px; }
+.st-list { list-style:none; }
+.st-list li { font-size:13px; color:#34483c; line-height:1.8; padding:7px 0 7px 14px; border-bottom:1px dotted var(--line); position:relative; }
+.st-list li::before { content:''; position:absolute; left:0; top:15px; width:6px; height:6px; border-radius:50%; background:var(--red); }
+.st-list li b { color:var(--navy); }
+.note { margin-top:10px; font-size:12.6px; line-height:1.75; border-radius:8px; padding:10px 14px; }
+.note.warn { background:#fff3ec; border-left:3px solid var(--red); color:#7a3510; }
+.note.tip { background:#f1f9e4; border-left:3px solid var(--gold); color:#3d4f12; }
+.note.link { background:#eef4f9; border-left:3px solid #5b84a8; color:#2c4a63; }
+.ratio { display:flex; border-radius:8px; overflow:hidden; margin-top:12px; font-size:12px; font-weight:700; color:#fff; text-align:center; }
+.ratio div { padding:9px 4px; }
+.check { margin-top:20px; background:#fff; border:1.5px solid var(--navy2); border-radius:12px; padding:16px 18px; }
+.check-title { font-weight:700; color:var(--navy); font-size:14px; margin-bottom:8px; }
+.check ul { list-style:none; }
+.check li { font-size:13px; color:#34483c; line-height:2; }
+.check li::before { content:'☐ '; color:var(--navy2); font-weight:700; }
+.fine { font-size:11px; color:var(--muted); margin-top:14px; }
+
+/* ── 레슨 일정 ── */
+.coach-card { background:linear-gradient(135deg,#0f3d2e,#1f6b4a); color:#fff; border-radius:14px; padding:20px 22px; margin-top:18px; }
+.coach-head { display:flex; align-items:center; gap:10px; margin-bottom:6px; }
+.coach-new { background:var(--red); font-size:10.5px; font-weight:700; padding:2px 9px; border-radius:10px; }
+.coach-name { font-family:'Black Han Sans',sans-serif; font-size:22px; color:var(--gold); }
+.coach-desc { font-size:13px; color:rgba(255,255,255,.85); line-height:1.75; }
+.lesson-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:8px; margin-top:14px; }
+.ls { background:rgba(255,255,255,.07); border-radius:8px; padding:8px 4px; text-align:center; font-size:13px; }
+.ls small { display:block; font-size:10px; }
+.ls.past { color:rgba(255,255,255,.28); text-decoration:line-through; }
+.ls.now { background:var(--gold); color:var(--navy); font-weight:900; box-shadow:0 0 0 2px #fff inset; }
+.ls.next { color:rgba(255,255,255,.62); font-weight:300; }
+.legend { font-size:11px; color:rgba(255,255,255,.55); margin-top:10px; }
+
+.ph-grid { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:6px; }
+.ph { margin:0; background:#fff; border-radius:10px; overflow:hidden; box-shadow:0 1px 4px rgba(0,0,0,.08); }
+.ph img { width:100%; display:block; aspect-ratio:4/3; object-fit:cover; }
+.ph figcaption { font-size:11.5px; color:#34483c; padding:7px 9px; line-height:1.5; }
+.ph figcaption b { color:var(--navy); }
+@media (max-width:600px){ .ph-grid { grid-template-columns:1fr; } }
+@media (max-width:600px){
+  .section { padding:28px 18px 26px; }
+  .hero { padding:30px 22px 24px; }
+  .logo { font-size:46px; }
+  .mc-grid { grid-template-columns:1fr; }
+  .lesson-grid { grid-template-columns:repeat(4,1fr); }
+  .tbl { font-size:11.5px; }
+  .bonus { padding:18px 14px; }
+  .footer { padding:20px 22px; }
+}
+
+/* ── Vol.29 추가: 알쓸신탁 탁구화 ── */
+.brand { display:inline-block; font-size:10.5px; font-weight:700; padding:1px 7px; border-radius:5px; color:#fff; margin-bottom:3px; }
+.b-miz { background:#1e4fa3; } .b-btf { background:#d32f2f; } .b-don { background:#555; }
+.pick3 { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-top:12px; }
+.pick3 div { background:#fff; border:1.5px solid var(--gold); border-radius:10px; padding:10px 8px; text-align:center; font-size:12.5px; color:#34483c; line-height:1.6; }
+.pick3 b { display:block; color:var(--red); font-size:13px; margin-bottom:3px; }
+.ls.past { background:rgba(0,0,0,.22); color:rgba(255,255,255,.3); text-decoration:line-through; }
+@media (max-width:600px){ .pick3 { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<div class="page">
+<div class="header">
+<div class="ribbon">
+<span>파주 일레븐탁구교실 · 일레븐뉴스레터</span>
+<span>매주 월요일 발행</span>
+</div>
+<div class="hero">
+<div class="pub-label">Eleven Table Tennis Weekly Newsletter</div>
+<div class="logo">일레븐<em>뉴스</em></div>
+<div class="tagline">국내외 탁구 소식을 한 눈에 — 동호인과 함께 성장하는 탁구 미디어</div>
+<div class="hero-foot">
+<span class="badge badge-vol">VOL. 29</span>
+<span class="badge badge-date">기준일: 2026.12.07 (월)</span>
+<span class="badge badge-week">취재 기간: 2026.11.30 (월) ~ 12.06 (일)</span>
+</div>
+</div>
+<div class="nav-tabs">
+<div class="tab"><span class="tab-n">1</span>국내 이슈</div>
+<div class="tab"><span class="tab-n">2</span>해외 이슈</div>
+<div class="tab"><span class="tab-n">3</span>기술 용어</div>
+<div class="tab"><span class="tab-n">4</span>주요 일정</div>
+</div>
+</div>
+
+<div class="body">
+
+<!-- ═════════════ 1장 국내 ═════════════ -->
+<div class="section">
+<div class="sec-head">
+<div class="sec-num">1</div>
+<div class="sec-title">국내 탁구 이슈</div>
+<div class="sec-icon">🇰🇷</div>
+</div>
+
+<div class="card hot">
+<span class="pick-badge">HOT</span>
+<span class="tag tag-red">혼성 팀 월드컵</span>
+<div class="card-date">2026.12.06 (일) · 중국 청두 · 3위 결정전</div>
+<div class="card-title">🥉 독일 8-3 완파! 혼성 팀 월드컵 동메달… 2년 만에 다시 시상대로</div>
+<div class="card-body">
+한국 탁구 대표팀이 <strong>2026 ITTF 혼성 팀 월드컵</strong> 3위 결정전에서 독일을 게임 점수 <strong>8-3</strong>으로 꺾고 동메달을 땄습니다. 지난해 3위 결정전에서 독일에 7-8로 져 메달을 놓쳤는데, 1년 만에 같은 상대에게 설욕했습니다.
+<table class="tbl">
+<tr><th style="width:22%">종목</th><th>한국</th><th>독일</th><th style="width:22%">결과 (누적)</th></tr>
+<tr><td class="k">혼합복식</td><td>임종훈·유예린</td><td>두다·미텔함</td><td class="c">1-2 패 (1-2)</td></tr>
+<tr><td class="k">남자단식</td><td>장우진</td><td>프란치스카</td><td class="c">3-0 승 (4-2)</td></tr>
+<tr><td class="k">여자단식</td><td>신유빈</td><td>카우프만</td><td class="c">3-0 승 (7-2)</td></tr>
+<tr><td class="k">남자복식</td><td>임종훈·오준성</td><td>두다·당치우</td><td class="c">1-1 (8-3) 🏁</td></tr>
+</table>
+<div class="card-div"></div>
+첫 혼합복식을 내줬지만 <strong>장우진</strong>(11-8, 11-7, 11-3)과 <strong>신유빈</strong>(13-11, 11-8, 11-5)이 단식에서 한 게임도 내주지 않고 전세를 뒤집었습니다. 이어 <strong>임종훈–우리의 오준성</strong> 조가 남자복식 둘째 게임을 11-4로 따내며 8게임째를 채웠습니다. 김나영이 허리 부상으로 빠진 가운데 거둔 메달이라 더 값집니다.
+<div class="hl"><strong>📌 하루 전 준결승:</strong> 일본에 <strong>6-8</strong>로 아쉽게 졌습니다. 혼합복식(임종훈·유예린)과 남자복식(임종훈·오준성)은 이겼지만, 남녀 단식을 하리모토 남매에게 내줬고 마지막 여자복식에서 승부가 갈렸습니다.<br>
+<strong>역대 성적:</strong> 2023 준우승 → 2024 준우승 → 2025 4위 → <strong>2026 동메달</strong></div>
+</div>
+</div>
+
+<div class="card">
+<span class="tag tag-navy">조별리그</span>
+<div class="card-date">2026.11.29 (일) ~ 12.04 (금) · 조별리그 1조</div>
+<div class="card-title">8승 1패, 조 2위로 4강행… 중국에만 졌다</div>
+<div class="card-body">
+한국은 크로아티아(8-6)·영국(8-1)·스웨덴(8-2)을 꺾고 3연승으로 출발했습니다. 12월 1일에는 대회 4연패를 노리는 <strong>중국에 1-8</strong>로 졌는데, 오준성이 린스둥을 상대로 따낸 마지막 게임이 한국의 유일한 득점이었습니다.<br>
+이후 인도(8-5)·싱가포르(8-6)·홍콩(8-3)을 차례로 꺾었고, 브라질전 승리에 이어 최종전에서 <strong>프랑스를 8-5</strong>로 제압해 4강을 확정했습니다.
+<div class="card-div"></div>
+<div class="chips">
+<span class="chip win">8승 1패 · 1조 2위</span>
+<span class="chip">혼합복식 → 단식 → 복식 순서</span>
+<span class="chip">먼저 8게임 따면 승리</span>
+</div>
+프랑스전에서는 <strong>임종훈</strong>이 혼합복식과 남자복식에서 5게임을 합작하며 승리를 이끌었습니다.
+</div>
+</div>
+
+<div class="card">
+<span class="tag tag-gray">국내 대회</span>
+<div class="card-date">2026.12.23 (수) ~ 12.30 (수) · 제천체육관</div>
+<div class="card-title">국내 최고(最古) 대회, 제80회 종합탁구선수권 D-16</div>
+<div class="card-body">
+한국 탁구의 한 해를 결산하는 <strong>제80회 남녀종합탁구선수권대회</strong>가 이제 2주 남짓 남았습니다. 연령 구분 없이 실력을 겨루는 대회로, 선수단 600여 명이 출전합니다.<br>
+혼성 팀 월드컵과 WTT 파이널스를 마친 대표 선수들이 국내 무대에서 다시 맞붙는 연말 빅매치입니다.
+</div>
+</div>
+
+<div class="card gold-card">
+<span class="pick-badge gold-pick">일레븐</span>
+<span class="tag tag-gold">동호회 소식</span>
+<div class="card-date">2026.12.01 (화) · 12.03 (목) · 운정일레븐탁구장</div>
+<div class="card-title">🏓 김가영 코치 레슨 첫 주 시작!</div>
+<div class="card-body">
+새로 오신 <strong>김가영 코치</strong>의 12월 레슨이 첫 주 2회를 마쳤습니다. 이번 주에는 <strong>12월 8일(화)·10일(목)</strong>에 레슨이 이어집니다. 12월 전체 일정은 4장에서 확인하세요.
+<div class="hl"><strong>💡 활용 팁:</strong> 이번 호 기술용어 「위크 포인트 공략」처럼, 레슨 시간에 <strong>"제 약점은 ○○인데, 어떻게 보완하면 좋을까요?"</strong>라고 코치님께 구체적으로 물어보세요. 코치님이 오신 지 얼마 안 돼 회원 한 분 한 분의 약점을 다 파악하기 어려운 만큼, 내가 먼저 짚어 드리면 레슨이 훨씬 알차집니다. 내 약점을 알아야 상대 약점도 보입니다.</div>
+</div>
+</div>
+</div>
+
+<!-- ═════════════ 2장 해외 ═════════════ -->
+<div class="section">
+<div class="sec-head">
+<div class="sec-num">2</div>
+<div class="sec-title">해외 탁구 이슈</div>
+<div class="sec-icon">🌍</div>
+</div>
+
+<div class="card hot">
+<span class="pick-badge">HOT</span>
+<span class="tag tag-red">혼성 팀 월드컵</span>
+<div class="card-date">2026.12.06 (일) · 중국 청두 · 결승</div>
+<div class="card-title">🏆 '만리장성' 중국, 일본 8-1 완파… 혼성 팀 월드컵 4연패</div>
+<div class="card-body">
+결승은 2년 연속 <strong>중국과 일본</strong>의 대결이었고, 결과도 지난해와 같은 <strong>8-1</strong>이었습니다. 중국은 세 매치 만에 8게임을 채웠고, 경기는 1시간 29분 만에 끝났습니다.<br>
+중국은 2023년 첫 대회부터 한 번도 우승을 놓치지 않으며 <strong>대회 4연패</strong>를 달성했습니다. 조별리그부터 결승까지 <strong>11전 전승</strong>입니다. 일본은 9전 전승으로 조 1위를 하고 준결승에서 한국까지 꺾었지만, 이번에도 중국의 벽을 넘지 못했습니다.
+<div class="card-div"></div>
+<div class="chips">
+<span class="chip win">🥇 중국 (4연패)</span><span class="chip">🥈 일본</span><span class="chip">🥉 한국</span><span class="chip">4위 독일</span>
+</div>
+<div class="hl"><strong>🔍 눈여겨볼 점:</strong> 2028 LA 올림픽에서 혼성단체가 정식 종목이 됩니다. 이번 대회 결과대로라면 올림픽에서도 <strong>중국 1강, 일본·한국 추격</strong> 구도가 이어질 전망입니다. 한국은 일본과의 단식 격차를 줄이는 것이 숙제로 남았습니다.</div></div>
+</div>
+
+<div class="card">
+<span class="tag tag-navy">중국</span>
+<div class="card-date">2026.11.29 (일) ~ 12.03 (목) · 조별리그 1조</div>
+<div class="card-title">결승까지의 길: 중국, 조별리그 무패… 에이스 쉬게 하고도 8-0</div>
+<div class="card-body">
+중국은 첫날 브라질과 인도를 나란히 <strong>8-1</strong>로 꺾었고, 홍콩도 8-1로 눌렀습니다. 12월 1일 한국전에서는 혼합복식에 <strong>왕추친–쑨잉사</strong>를 내세워 8-1로 이겼습니다.<br>
+3일에는 하루에 두 경기를 치렀는데, 왕추친·쑨잉사를 쉬게 하고도 크로아티아를 <strong>8-0</strong>으로 이겼고, 저녁에는 싱가포르를 8-2로 꺾어 조 1위로 4강에 진출했습니다.
+<div class="hl"><strong>🔍 눈여겨볼 점:</strong> 경기 방식상 혼합복식에 나선 선수는 이어지는 단식에 나설 수 없습니다. 그래서 중국처럼 선수층이 두꺼운 팀이 유리하다는 평가가 나옵니다.</div>
+</div>
+</div>
+
+<div class="card">
+<span class="tag tag-gray">WTT 파이널스</span>
+<div class="card-date">2026.12.09 (수) ~ 12.13 (일) · 홍콩 카이탁 아레나</div>
+<div class="card-title">혼성 팀 월드컵 사흘 뒤 시즌 왕중왕전 'WTT 파이널스 홍콩' 개막</div>
+<div class="card-body">
+시즌 랭킹 상위 16명만 나서는 <strong>WTT 파이널스 홍콩 2026</strong>이 이번 주 수요일 개막합니다. 총상금은 <strong>130만 달러</strong>입니다.<br>
+여자 단식에는 <strong>신유빈·주천희</strong>, 남자 단식에는 <strong>장우진</strong>이 출전합니다. 혼합복식에는 <strong>임종훈–신유빈</strong> 조가 나서고, 중국의 왕추친–쑨잉사 조도 와일드카드로 합류했습니다.
+<div class="card-div"></div>
+<div class="chips">
+<span class="chip">12.10(목) 단식 16강·혼복 8강</span>
+<span class="chip">12.11(금) 혼복 4강</span>
+<span class="chip win">12.12(토) 혼복 결승</span>
+</div>
+대표 선수들이 청두에서 홍콩으로 바로 옮겨 가는 강행군입니다. 체력 관리가 성적을 좌우할 전망입니다.
+</div>
+</div>
+</div>
+
+<!-- ═════════════ 3장 기술용어 ═════════════ -->
+<div class="section">
+<div class="sec-head">
+<div class="sec-num">3</div>
+<div class="sec-title">기술 용어 연재</div>
+<div class="sec-icon">📖</div>
+</div>
+<div class="series-badge">📚 연재 순서: 기초→중급→심화→고급→멘탈→용품 | 이번 주: 심화⑤ 위크 포인트 공략</div>
+
+<div class="tech-box">
+<div class="tech-term">위크 포인트 공략</div>
+<div class="tech-eng">WEAK POINT ATTACK · 심화편 ⑤ — 상대 약점 찾기</div>
+<div class="tech-body">
+위크 포인트 공략은 <strong style="color:var(--gold)">상대가 가장 처리하기 싫어하는 공·코스·상황을 빨리 찾아내고, 경기 내내 그곳으로 공을 모으는</strong> 전술입니다.<br>
+누구에게나 약점은 있습니다. 백핸드가 약한 사람, 미들(오른쪽 팔꿈치) 처리가 어색한 사람, 하회전 공을 못 들어 올리는 사람, 짧은 공에 발이 늦는 사람 등입니다. 지난주 배운 <strong style="color:var(--gold)">플레이 패턴(Vol.28)</strong>이 '내 득점 루트'였다면, 이번 주는 그 루트를 <strong style="color:var(--gold)">상대 약점 쪽으로 겨누는 법</strong>입니다.<br>
+상위 부수 선수들은 1게임 초반 3~4점 동안 일부러 여러 코스와 회전을 섞어 보며 상대를 '정찰'합니다.
+</div>
+<div class="tech-tip"><strong>핵심 포인트</strong><br>
+① <strong>찾기</strong> — 초반 몇 점은 길이·회전·코스를 골고루 섞어 상대 반응을 살핍니다.<br>
+② <strong>모으기</strong> — 약점을 찾으면 서브·리시브·랠리의 공을 그쪽으로 집중합니다.<br>
+③ <strong>흔들기</strong> — 상대가 약점을 메우려 자리를 옮기면, 반대로 비게 된 쪽을 찌릅니다.</div>
+</div>
+
+<div class="card" style="margin-bottom:0">
+<span class="tag tag-navy">약점 유형별 공략표</span>
+<div class="card-title" style="padding-right:0">이런 모습이 보이면 — 이렇게 공략하세요</div>
+<table class="tbl">
+<tr><th style="width:24%">약점 유형</th><th>이런 신호가 보이면</th><th>이렇게 공략</th></tr>
+<tr><td class="k">백핸드 약함</td><td>백 쪽 공을 돌아서 포핸드로 치려 함, 백 블록이 높게 뜸</td><td>백 깊숙이 연속 공격 → 돌아설 때 포 사이드로 빼기</td></tr>
+<tr><td class="k">미들 처리 약함</td><td>몸 쪽 공에 포·백 결정이 늦고 어정쩡하게 막음</td><td>오른쪽 팔꿈치(미들)로 드라이브·롱서브 집중</td></tr>
+<tr><td class="k">하회전 약함</td><td>커트 공을 드라이브하면 네트에 자주 걸림</td><td>깊고 회전 많은 커트로 범실 유도, 높게 뜨면 3구 공격</td></tr>
+<tr><td class="k">짧은 공 약함</td><td>짧은 서브에 발이 안 들어오고 손만 뻗음</td><td>네트 앞 짧은 서브·스톱 → 다음 공은 깊게 찔러 앞뒤로 흔들기</td></tr>
+<tr><td class="k">풋워크 느림</td><td>좌우로 크게 움직인 뒤 다음 공 준비가 늦음</td><td>포 끝 → 백 끝으로 크게 돌리기, 같은 코스 2번 후 반대로</td></tr>
+<tr><td class="k">속도 변화 약함</td><td>빠른 공은 잘 막는데 느린 공에 범실</td><td>강–약 섞기(Vol.20 체인지 오브 페이스), 루프 후 강타</td></tr>
+</table>
+<div class="note tip">💬 <b>정찰 순서 공식</b> — ① 백 깊숙이 1구 ② 미들로 1구 ③ 짧은 하회전 1구. 초반 세 점만 이렇게 보내 봐도 상대가 어디서 흔들리는지 대부분 드러납니다.</div>
+</div>
+
+<div class="mc-grid">
+<div class="mc bad">
+<div class="mc-title">❌ 흔한 실수</div>
+<ul>
+<li>상대를 보지 않고 매번 내 주력 코스로만 친다</li>
+<li>약점을 찾고도 점수 차가 벌어지면 잊어버린다</li>
+<li>약점 한 곳만 계속 쳐서 상대가 미리 자리를 잡게 만든다</li>
+<li>약점을 노리느라 무리하게 사이드 라인 끝을 겨냥해 범실</li>
+<li>상대 약점만 보고 내 약점이 공략당하는 건 모른다</li>
+</ul>
+</div>
+<div class="mc good">
+<div class="mc-title">✅ 올바른 동작</div>
+<ul>
+<li>1게임 초반 3~4점은 코스·회전을 섞어 '정찰'한다</li>
+<li>찾은 약점은 게임이 바뀌어도 끝까지 공략한다</li>
+<li>약점 쪽 2~3구 → 반대쪽 1구로 리듬을 깨 준다</li>
+<li>코스는 사이드 라인 안쪽 한 뼘, 70% 힘으로 정확하게</li>
+<li>세트 사이에 "상대는 ○○가 약하다"를 한 줄로 정리한다</li>
+</ul>
+</div>
+</div>
+
+<div class="hl"><strong>💡 일레븐 TIP:</strong> 다음 정기대회에서는 경기 전에 상대 경기를 1게임만 지켜보세요. "백이 약하다", "짧은 공에 발이 늦다"처럼 <strong>한 줄 메모</strong>만 해 둬도 첫 게임부터 출발이 달라집니다. 다음 주(Vol.30)는 <strong>심화⑥ 백핸드 플릭 &amp; 바나나 플릭</strong>을 다룹니다!</div>
+
+<!-- ── 알쓸신탁 ── -->
+<div class="bonus">
+<span class="bonus-label">💡 알쓸신탁</span>
+<div class="bonus-title">탁구화가 정말 다른가?<br>— 일반 운동화와의 차이</div>
+<div class="bonus-sub">알아두면 쓸모 있는 신기한 탁구 이야기 — 발밑부터 다시 보기</div>
+<div class="bonus-intro"><b>결론부터! 다릅니다.</b> 탁구는 앞으로 달리는 운동이 아니라 <b>좌우로 짧고 빠르게 멈췄다 출발하는</b> 운동입니다. 탁구화는 바로 이 동작에 맞춰 설계된 신발입니다. 풋워크(Vol.05)가 늘지 않는다면 신발부터 확인해 보세요.</div>
+
+<div class="st">
+<div class="st-head"><div class="st-no">1</div><div class="st-title">한눈에 보는 차이</div></div>
+<table class="tbl">
+<tr><th style="width:18%">구분</th><th>👟 탁구화</th><th>🏃 러닝화·일반 운동화</th></tr>
+<tr><td class="k">밑창</td><td>생고무(검 러버) — 실내 바닥에 착 붙음</td><td>아스팔트용 — 실내에서 미끄러지고 바닥에 자국이 남음</td></tr>
+<tr><td class="k">쿠션</td><td>얇고 낮음 — 바닥 감각이 살고 반응이 빠름</td><td>두껍고 푹신함 — 무게중심이 높아짐</td></tr>
+<tr><td class="k">측면 지지</td><td>옆면 보강 — 사이드 스텝에 강함</td><td>앞뒤 움직임 위주 설계 — 발목 꺾임 위험</td></tr>
+<tr><td class="k">무게</td><td>가볍고 유연함 — 앞꿈치 준비 자세가 편함</td><td>상대적으로 무겁고 둔함</td></tr>
+<tr><td class="k">앞코</td><td>앞꿈치 끌림에 대비해 보강</td><td>보강이 약해 빨리 닳음</td></tr>
+</table>
+</div>
+
+<div class="st">
+<div class="st-head"><div class="st-no">2</div><div class="st-title">일반 운동화로 치면 안 되나?</div></div>
+<div class="st-lead">입문 단계라면 꼭 탁구화가 아니어도 됩니다. 다만 피해야 할 신발은 분명히 있습니다.</div>
+<div class="mc-grid" style="margin-top:6px">
+<div class="mc bad">
+<div class="mc-title">❌ 피해야 할 신발</div>
+<ul>
+<li>러닝화 (두꺼운 쿠션)</li>
+<li>패션 운동화·스니커즈</li>
+<li>밑창이 닳아 매끈해진 신발</li>
+</ul>
+</div>
+<div class="mc good">
+<div class="mc-title">✅ 대신 신어도 되는 신발</div>
+<ul>
+<li>실내용 배드민턴화</li>
+<li>배구화</li>
+<li>→ 실내 코트용이라 구조가 비슷함</li>
+</ul>
+</div>
+</div>
+<div class="note warn">⚠ <b>러닝화는 특히 주의!</b> 두꺼운 쿠션 때문에 좌우로 급하게 멈출 때 발목이 접질리기 쉽습니다. 미끄러짐과 발목 부상 위험이 가장 큰 신발입니다.</div>
+</div>
+
+<div class="st">
+<div class="st-head"><div class="st-no">3</div><div class="st-title">시중 대표 탁구화</div></div>
+<table class="tbl">
+<tr><th style="width:28%">모델</th><th>특징</th><th style="width:18%">가격대</th></tr>
+<tr><td class="k"><span class="brand b-miz">미즈노</span><br>웨이브 드라이브 9</td><td>드라이브 시리즈 9세대로, 이전 세대보다 30g 가벼움. 신유빈 선수가 신어 일명 '신유빈 탁구화'</td><td class="c">13~14만 원</td></tr>
+<tr><td class="k"><span class="brand b-miz">미즈노</span><br>웨이브 드라이브 Z</td><td>XG 러버 밑창으로 접지력이 뛰어남. 270mm 기준 약 267g인 스테디셀러</td><td class="c">13만 원대</td></tr>
+<tr><td class="k"><span class="brand b-miz">미즈노</span><br>웨이브 메달 보아</td><td>끈 대신 다이얼(BOA)로 조이는 방식이라 착용이 간편함</td><td class="c">16~19만 원</td></tr>
+<tr><td class="k"><span class="brand b-miz">미즈노</span><br>랩보아</td><td>최근 나온 프리미엄 BOA 모델</td><td class="c">17~18만 원</td></tr>
+<tr><td class="k"><span class="brand b-btf">버터플라이</span><br>레조라인 리포네스</td><td>해외 코치 리뷰에서 종합 1위로 꼽힌 모델</td><td class="c">10만 원대</td></tr>
+<tr><td class="k"><span class="brand b-btf">버터플라이</span><br>레조라인 리스</td><td>입문용으로 인기가 많고 할인 폭이 큼</td><td class="c">8~12만 원</td></tr>
+<tr><td class="k"><span class="brand b-don">도닉</span><br>드레이븐</td><td>탁구용품점들이 추천하는 가성비 모델</td><td class="c">합리적</td></tr>
+</table>
+<div class="pick3">
+<div><b>🔰 입문</b>레조라인 리스<br>도닉 드레이븐</div>
+<div><b>🏓 동호인 주력화</b>웨이브 드라이브 9<br>웨이브 드라이브 Z</div>
+<div><b>⚙️ 편하게 조여 신기</b>BOA 다이얼 모델</div>
+</div>
+</div>
+
+<div class="st">
+<div class="st-head"><div class="st-no">4</div><div class="st-title">고르는 팁</div></div>
+<ul class="st-list">
+<li><b>발볼부터 확인하세요.</b> 일본 브랜드는 발볼이 좁은 편이라 꼭 신어 보고 사세요.</li>
+<li><b>밑창이 매끈해지면 교체할 때입니다.</b> 접지력이 떨어지면 부상 위험이 커집니다.</li>
+<li><b>탁구장 전용으로 신으세요.</b> 밖에서 신으면 밑창에 먼지가 붙어 금방 미끄러워집니다.</li>
+</ul>
+</div>
+
+<div class="check">
+<div class="check-title">✔ 이번 주 실천 체크리스트</div>
+<ul>
+<li>지금 신는 신발 밑창을 뒤집어 닳은 곳을 확인한다</li>
+<li>러닝화로 치고 있다면 실내용 코트화로 바꾼다</li>
+<li>탁구화는 탁구장 안에서만 신는다</li>
+<li>새로 산다면 매장에서 사이드 스텝을 밟아 보고 고른다</li>
+</ul>
+</div>
+<div class="fine">※ 가격은 2026년 12월 온라인·탁구용품점 판매가 기준이며, 판매처와 할인 시기에 따라 달라질 수 있습니다.</div>
+</div>
+</div>
+
+<!-- ═════════════ 4장 일정 ═════════════ -->
+<div class="section">
+<div class="sec-head">
+<div class="sec-num">4</div>
+<div class="sec-title">이번 주 탁구 주요 일정</div>
+<div class="sec-period">2026.12.07 (월) ~ 12.13 (일)</div>
+</div>
+<div class="week-label">📅 이번 주 (12월 7일 ~ 13일)</div>
+<div class="sch-grid">
+
+<div class="sch-item dom">
+<div class="sch-date"><div class="sch-month">DEC</div><div class="sch-day">08</div><div class="sch-dow">화</div></div>
+<div><div class="sch-name">🏓 김가영 코치 레슨</div>
+<div class="sch-info">운정일레븐탁구장 · 12월 레슨 3회차</div></div>
+</div>
+
+<div class="sch-item intl">
+<div class="sch-date"><div class="sch-month">DEC</div><div class="sch-day">9~13</div><div class="sch-dow">수~일</div></div>
+<div><div class="sch-name">🌏 WTT 파이널스 홍콩 2026</div>
+<div class="sch-info">홍콩 카이탁 아레나 · 시즌 왕중왕전 · 총상금 130만 달러<br>한국: 장우진(남단), 신유빈·주천희(여단), 임종훈–신유빈(혼복)</div></div>
+</div>
+
+<div class="sch-item dom">
+<div class="sch-date"><div class="sch-month">DEC</div><div class="sch-day">10</div><div class="sch-dow">목</div></div>
+<div><div class="sch-name">🏓 김가영 코치 레슨</div>
+<div class="sch-info">운정일레븐탁구장 · 12월 레슨 4회차</div></div>
+</div>
+</div>
+
+<div class="coach-card">
+<div class="coach-head"><span class="coach-new">NEW COACH</span><span class="coach-name">김가영 코치 · 12월 레슨 전체 일정</span></div>
+<div class="coach-desc">핌플 수비수 대학 선출 · 매주 화·목요일 레슨 (12월 총 8회)</div>
+<div class="lesson-grid">
+<div class="ls past">12.01<small>화</small></div>
+<div class="ls past">12.03<small>목</small></div>
+<div class="ls now">12.08<small>화 · 이번 주</small></div>
+<div class="ls now">12.10<small>목 · 이번 주</small></div>
+<div class="ls next">12.15<small>화</small></div>
+<div class="ls next">12.17<small>목</small></div>
+<div class="ls next">12.22<small>화</small></div>
+<div class="ls next">12.24<small>목</small></div>
+</div>
+<div class="legend">■ 진한 칸: 이번 주 레슨 &nbsp;|&nbsp; 흐린 글씨: 남은 일정 &nbsp;|&nbsp; 어두운 글씨·취소선: 지난 레슨</div>
+</div>
+
+<div class="hl">📋 <strong>다음 주 예고:</strong> 연말 빅매치 제80회 종합탁구선수권 (12.23~30, 제천체육관) 준비 소식 / 다음 호 기술용어: 심화⑥ 백핸드 플릭 &amp; 바나나 플릭</div>
+</div>
+
+</div>
+
+<div class="footer">
+<div>
+<div class="footer-logo">🏓 일레븐뉴스</div>
+<div class="footer-sub">파주 일레븐탁구교실 · 일레븐뉴스레터</div>
+</div>
+<div class="footer-info">
+주간 탁구 뉴스레터 Vol.29<br>
+취재 기간: 2026.11.30 ~ 12.06<br>
+발행일: 2026.12.07 (월)
+</div>
+</div>
+</div>
+</body>
+</html>
